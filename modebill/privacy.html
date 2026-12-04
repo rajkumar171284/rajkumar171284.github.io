@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy — ModeBill</title>
+  <meta name="description" content="Privacy policy for ModeBill, an offline-first billing app, and for ModeBill WhatsApp ordering. Includes how to request deletion of your data.">
+  <link rel="canonical" href="https://rajkumar171284.github.io/modebill/privacy.html">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Privacy policy — ModeBill">
+  <meta property="og:description" content="How ModeBill and ModeBill WhatsApp ordering handle information, and how to ask for your data to be deleted.">
+  <meta property="og:url" content="https://rajkumar171284.github.io/modebill/privacy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_IN">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/">
+        <svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
+          <rect width="40" height="40" rx="9" fill="#1e3a2f"/>
+          <text x="20" y="27" text-anchor="middle" fill="#f4efe6" font-size="16" font-family="Georgia, serif" font-weight="700">RL</text>
+        </svg>
+        <span class="brand-name">Raj<span>Labs</span></span>
+      </a>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="/#about">About</a></li>
+          <li><a href="/#apps">Apps</a></li>
+          <li><a href="/#contact">Contact</a></li>
+          <li><a href="/privacy.html">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="wrap page-main">
+    <h1>ModeBill privacy policy</h1>
+    <p class="meta">Effective date: 5 December 2026</p>
+
+    <p>This policy is for the <strong>ModeBill</strong> app and the <strong>ModeBill DEV</strong> test app on Android, and for <strong>ModeBill WhatsApp ordering</strong> — when a customer messages a shop that has linked ModeBill to a WhatsApp Business number.</p>
+
+    <p>ModeBill is made by RajLabs (legal name RAJLABS), a micro enterprise owned by Rajkumar Arun Arumugam. Udyam registration: UDYAM-TN-34-0125721. Address: 1, F3, MC Buildings, Parsuvanath Avenue, ALS Road, Madambakkam, Chennai, Chengalpattu District, Tamil Nadu 600126, India. In this policy, “we” and “us” means RajLabs.</p>
+
+    <p><strong>In short:</strong> a shop’s bills, items, stock, customers and dues stay on that shop’s phone, not on our servers. Optional features (voice billing, bill scan, crash reports, a paid Pro plan, Google Drive backup, and WhatsApp ordering) send only what is needed, as explained below. When a customer orders through a shop’s WhatsApp number, we process that order so the shop can receive it and reply. We do not sell data, and we do not show ads in ModeBill.</p>
+
+    <h2>1. Data stored on the shop’s phone</h2>
+    <p>ModeBill is offline-first. Everything the shop enters is stored in a database inside the app on the phone (SQLite):</p>
+    <ul>
+      <li>the shop’s business profile (name, mobile number, address, GSTIN, state, UPI ID);</li>
+      <li>items and services, prices, stock, GST rates and HSN/SAC codes;</li>
+      <li>customers (names, phone numbers) and their dues (udhaar);</li>
+      <li>bills, payments and reports;</li>
+      <li>if WhatsApp ordering is used: a copy of incoming WhatsApp orders, plus the WhatsApp number ID and pairing code used to link the app.</li>
+    </ul>
+    <p>We have no account sign-in and no server copy of this on-phone billing data, and we cannot see it. If the shop uninstalls the app or clears its data, it is deleted from that phone unless they have a backup.</p>
+
+    <h2>2. Sharing bills and lists from the phone</h2>
+    <p>When a shop shares a bill, the app makes a PDF on the phone and can open WhatsApp for that customer, or the phone’s share sheet. When a shop shares a low-stock list with a supplier, the app builds a plain-text message on the phone and opens WhatsApp or the share sheet. In both cases the message goes only to the app and person the shop chooses. We do not send those bills or lists to our servers. This is different from <a href="#whatsapp-ordering">WhatsApp ordering</a> below, which uses the WhatsApp Cloud API.</p>
+
+    <h2>3. Low-stock notifications</h2>
+    <p>If the shop turns on stock alerts, the app can show a notification on that phone when an item falls to its alert level. Stock figures never leave the phone. Alerts can be turned off in Settings. On Android 13 and later, the app asks for notification permission first.</p>
+
+    <h2>4. Backups</h2>
+    <ul>
+      <li><strong>Google Drive backup (optional):</strong> if the shop connects Google Drive in Settings → Backup, the app saves a copy of the on-phone data to the shop’s own Google Drive about once a day (and after every 20 bills), keeping the newest 7 copies. It asks Google only for the <code>drive.appdata</code> permission: a hidden folder that only ModeBill can see. It cannot see or change other Drive files. The copy goes straight from the phone to Google; we do not receive it. Google sign-in is used only for this. The shop can turn it off in the app, and can remove the app’s access and its hidden data in their Google account (Security → Third-party connections, or Drive → Settings → Manage apps).</li>
+      <li><strong>Backup to a file:</strong> the app writes the data to a backup file and opens the share sheet. The file goes where the shop chooses (for example Google Drive, or WhatsApp or email to themselves) and is handled under that service’s terms. The file is not encrypted: it should be kept somewhere private.</li>
+      <li><strong>Android backup:</strong> the app does not take part in Android’s automatic backup. A reinstall starts empty unless the shop restores from Google Drive or a backup file.</li>
+    </ul>
+
+    <h2>5. AI features (voice billing, bill scan, HSN suggestion)</h2>
+    <p>These features are optional, ask before first use, and can be turned off in Settings → AI features. When they are used, the app sends the following to our server (Google Firebase Cloud Functions, region asia-south1, Mumbai, India), which passes it to Google’s Gemini AI to read:</p>
+    <ul>
+      <li><strong>Voice billing:</strong> the recording (up to about 30 seconds), and the names, other names, units and sizes of the shop’s items, so the AI can match what was said.</li>
+      <li><strong>Supplier bill scan:</strong> the photo the shop takes or picks, and the same item details.</li>
+      <li><strong>HSN suggestion:</strong> the name and unit of the one item.</li>
+    </ul>
+    <p>Prices, stock, customers’ phone numbers, dues and bills are never sent. Recordings and photos are used only to answer that request: our server does not store them or the answer, and does not log their content. Google processes them under the Gemini API terms.</p>
+    <p>To apply a daily limit, the server stores a random ID made by the app on the phone (not a name or number) with a count of uses per day. The app also uses Firebase App Check (Google Play Integrity) to prove requests come from the genuine app.</p>
+
+    <h2>6. Crash reports</h2>
+    <p>Release versions of the app use Google Firebase Crashlytics to tell us when the app crashes or hits an error. A report contains the time, the app version, the phone model, the Android version, an ID that Crashlytics creates for the installation, and where in the app’s code the problem happened. Before an error is sent, the app removes names, phone numbers, amounts and other text that could be the shop’s data. We use reports only to fix bugs. Google keeps them for 90 days (see <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>).</p>
+
+    <h2>7. ModeBill Pro</h2>
+    <p>Pro is a subscription bought through Google Play. Google handles the payment; we never see card or UPI details. To unlock Pro on the phone and check it for the AI limits, the app and our server use RevenueCat (our subscription service provider), which receives the app’s random ID for the phone and the purchase details (product, dates, status) from Google Play. Shop data is never sent. See <a href="https://www.revenuecat.com/privacy">RevenueCat’s privacy policy</a>.</p>
+
+    <h2>8. Feedback</h2>
+    <p>If a shop uses Settings → Send feedback, the message goes by WhatsApp or email with the app version and phone model, and a screenshot if one is added. We use it only to reply and to improve the app.</p>
+
+    <h2 id="whatsapp-ordering">9. WhatsApp ordering</h2>
+    <p>If a shop links ModeBill to their WhatsApp Business number, customers can message that number and place an order. This uses Meta’s <strong>WhatsApp Cloud API</strong>. It is separate from a shop sharing a bill or stock list from the phone (section 2).</p>
+    <p><strong>How it works.</strong> WhatsApp (Meta) delivers the inbound message to us. Our servers — Google Firebase on Google Cloud, region asia-south1 (Mumbai, India) — process it and store it under that shop. The shop sees the order in ModeBill on their phone. We may send order replies back to the customer on WhatsApp (for example a menu, or to confirm, accept or reject an order). If the shop allows notifications, we may also send a push notification to the shop’s phone about a new order, using Google Firebase Cloud Messaging (FCM).</p>
+    <p><strong>What we process</strong> for this service:</p>
+    <ul>
+      <li>the customer’s WhatsApp phone number;</li>
+      <li>the customer’s WhatsApp profile name, if WhatsApp sends it;</li>
+      <li>message contents and menu selections (for example a greeting, taps on items, or a note on the order);</li>
+      <li>order lines, quantities, prices and the total;</li>
+      <li>whether a reply was delivered and, if a send failed, a status code;</li>
+      <li>for the shop: the WhatsApp phone number ID, the pairing code used to link the app, a copy of the shop’s menu (item names, sizes, prices, and whether an item is in stock — not stock counts), a random install ID, and the phone’s notification token (FCM) so we can alert the shop to a new order.</li>
+    </ul>
+    <p>We use this only to take orders for that shop and to send order-related replies. We do not use it for advertising, and we do not contact customers for any other purpose.</p>
+    <p><strong>Who it is shared with.</strong> The shop (so they can fulfil the order); Meta, as the WhatsApp channel the customer already used; and Google, as our hosting and notification provider (Firebase, Cloud Functions, Firestore and FCM). We do not sell this data. We do not share it with other shops or with advertisers.</p>
+    <p>Meta processes WhatsApp messages under the <a href="https://www.whatsapp.com/legal/privacy-policy">WhatsApp privacy policy</a> and <a href="https://www.facebook.com/policy.php">Meta’s privacy policy</a>. Google processes the data we store and the push notifications under the <a href="https://policies.google.com/privacy">Google privacy policy</a> and <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>.</p>
+
+    <h2>10. How long we keep data</h2>
+    <ul>
+      <li><strong>On the phone:</strong> until the shop deletes it, clears the app’s storage, or uninstalls the app (unless they have a backup).</li>
+      <li><strong>Voice recordings and scan photos:</strong> we do not store them.</li>
+      <li><strong>Crash reports:</strong> Google keeps them for 90 days.</li>
+      <li><strong>AI usage counts</strong> linked to the random install ID: while the shop uses the service.</li>
+      <li><strong>WhatsApp orders, messages and the shop’s uploaded menu:</strong> kept while the shop uses WhatsApp ordering. There is no automatic deletion of orders or messages today. We delete them when the shop asks us to, or when the shop stops using the service and asks us to close it.</li>
+      <li><strong>Notification tokens:</strong> removed when the shop unlinks WhatsApp in the app, or when the token is no longer valid.</li>
+      <li><strong>Short-lived delivery and session records:</strong> marked to expire after a few days.</li>
+    </ul>
+
+    <h2 id="data-deletion">11. How to ask us to delete data</h2>
+    <p>You can ask us to delete personal data as follows. We aim to complete a request within 30 days and will email you when it is done.</p>
+    <p><strong>If you are a customer</strong> who messaged or ordered through a shop’s WhatsApp number, email <a href="mailto:arajkumar1784@gmail.com?subject=ModeBill%20data%20deletion">arajkumar1784@gmail.com</a> with:</p>
+    <ul>
+      <li>the words “ModeBill data deletion”;</li>
+      <li>your WhatsApp number;</li>
+      <li>the name of the shop, if you know it.</li>
+    </ul>
+    <p>We will delete your messages and orders from our servers. The shop may still have a copy on their own phone, which we cannot erase remotely. Please also contact the shop if you want them to delete their copy.</p>
+    <p><strong>If you are a shop owner</strong> using ModeBill:</p>
+    <ul>
+      <li>You can delete bills, customers and items in the app, or clear the app’s storage or uninstall it. That removes data on that phone. It does not remove a Google Drive or file backup you made, and it does not remove WhatsApp data on our servers.</li>
+      <li>Unlinking WhatsApp in Settings stops new WhatsApp orders to this phone and removes this phone’s notification token. It does not, by itself, delete past WhatsApp orders or messages on our servers.</li>
+      <li>To delete your shop’s WhatsApp data from our servers (messages, orders, menu and tokens), email <a href="mailto:arajkumar1784@gmail.com?subject=ModeBill%20data%20deletion">arajkumar1784@gmail.com</a> with “ModeBill data deletion”, your WhatsApp phone number ID or business name, and enough detail for us to identify the shop (for example the pairing code you use to link the app).</li>
+    </ul>
+    <p>You can also ask us to tell you what personal data we hold, or to correct it, at the same email address.</p>
+
+    <h2>12. What we don’t do</h2>
+    <p>No ads in ModeBill, no selling or renting of data, no tracking across other apps, and no sign-up for ordinary billing on the phone. Pro is optional; the rest of the app can be used without it.</p>
+
+    <h2>13. Children</h2>
+    <p>ModeBill is for businesses and is not meant for children under 18. We do not knowingly collect personal information from children. WhatsApp ordering is intended for adult customers placing an order with a shop. If you believe we have data about a child, email us and we will delete it.</p>
+
+    <h2>14. Security</h2>
+    <p>Data sent to our servers or to our service providers travels over encrypted connections (HTTPS/TLS). Shop billing data stays on the phone unless the shop uses a backup, an AI feature, or WhatsApp ordering, as described above. WhatsApp ordering data is stored in Google Cloud in asia-south1 (Mumbai, India). The ModeBill app does not read our database directly; it talks to our server using a pairing code and App Check. Access is limited to running the service. No system is perfect. If we become aware of a breach that affects your personal data, we will inform you as required by law.</p>
+
+    <h2>15. Indian law and your rights</h2>
+    <p>We handle personal data in line with the Digital Personal Data Protection Act, 2023 and other applicable Indian law. We use this data to provide ModeBill and WhatsApp ordering, to keep the service secure, and to meet legal duties that apply to us.</p>
+    <p>You may ask to access, correct or delete your personal data, or to withdraw consent where we rely on it, by writing to the grievance contact below. We will respond within a reasonable time, and in any case within the time the law requires.</p>
+    <p>Some processing is done by our service providers: Google (Firebase and related services, with our ModeBill servers in Mumbai, India); Meta (WhatsApp), which may process messages on Meta’s systems under WhatsApp’s terms, including servers outside India; and RevenueCat, for Pro subscriptions.</p>
+
+    <h2 id="grievance">16. Grievance contact</h2>
+    <p>To raise a privacy question or complaint under the Digital Personal Data Protection Act, 2023, write to our grievance contact:</p>
+    <p>Rajkumar Arun Arumugam<br>
+    RajLabs (RAJLABS)<br>
+    1, F3, MC Buildings, Parsuvanath Avenue, ALS Road,<br>
+    Madambakkam, Chennai, Chengalpattu District,<br>
+    Tamil Nadu 600126, India<br>
+    Email: <a href="mailto:arajkumar1784@gmail.com">arajkumar1784@gmail.com</a><br>
+    Phone: <a href="tel:+918754972875">+91 87549 72875</a></p>
+    <p>We will acknowledge and work to resolve the complaint. If you are not satisfied, you may also write to the Data Protection Board of India, as provided under that Act.</p>
+
+    <h2>17. Changes</h2>
+    <p>If this policy changes, we will update this page and the date at the top. For changes that affect the app, we will also mention them in the app’s release notes when we can.</p>
+
+    <h2>18. Contact</h2>
+    <p>RajLabs (RAJLABS), Madambakkam, Chennai, Tamil Nadu, India · <a href="mailto:arajkumar1784@gmail.com">arajkumar1784@gmail.com</a> · <a href="tel:+918754972875">+91 87549 72875</a></p>
+
+    <p>© 2026 RajLabs, Chennai, India</p>
+  </main>
+</body>
+</html>

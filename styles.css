@@ -286,6 +286,7 @@ footer a:hover { color: var(--accent); }
 .page-main h2 {
   font-size: 1.25rem;
   margin-top: 1.8em;
+  scroll-margin-top: 88px;
 }
 .meta { color: var(--muted); margin-bottom: 28px; }
 
